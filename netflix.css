@@ -1,0 +1,203 @@
+body{
+    margin: 0;
+    padding:0;
+    background-image: url(https://wallpapercg.com/download/stranger-things-season-2--10924.jpg);
+    background-size: cover;
+
+
+
+}
+.Main{
+    display: flex;
+    justify-content: space-between; 
+    padding: 0 5px; 
+    width: 60%;
+    
+    
+   
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    
+}
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    flex-direction: column;
+    color: beige;
+    
+    
+}
+.TvShows{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    flex-direction: column;
+    color: beige;
+}
+.Movies{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    flex-direction: column;
+    color: beige; 
+
+    
+}
+.Series{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    flex-direction: column;
+    color:beige;
+}
+.logo{
+     display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+
+.desc{
+    display: flex;
+    justify-content: left;
+}
+.thriller{
+    display: flex;
+    justify-content: left;
+    color: beige;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 2%;
+    
+    
+
+}
+.h{
+  display: flex;
+    justify-content: left;
+    color: beige;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 2%;
+}
+.teen{
+    display: flex;
+    justify-content: left;
+    color: beige;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 2%;
+}
+
+
+.movie{
+    display: flex;
+    justify-content: left;
+    margin: 20px;
+    color:beige;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    
+}
+.info{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+
+}
+.year{
+    display: flex;
+    color: beige;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 2% ;
+}
+.director{
+    display: flex;
+    color: beige;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 2% ;
+}
+.season{
+    display: flex;
+    color: beige;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 2% ;
+}
+.par{
+    display: flex;
+    margin: 0;
+    padding: 0;
+
+}
+.about{
+    display: flex;
+    justify-content: left;
+    color: beige;
+    padding: 5px;
+    margin-left: 2%;
+    
+}
+.button{
+    display: flex;
+
+}
+.stream{
+    display: flex;
+    margin: 2.3%;
+    
+    color: blanchedalmond;
+    
+}
+.episode{
+     display: flex;
+    margin: 2.3%;
+   
+    color: blanchedalmond;
+    
+}
+.b1{
+    background-color: red;
+
+    color: beige;
+    border-radius: 5px;
+    width: 200px;
+    height: 40px;
+    
+    
+}
+.b2{
+    background-color: black;
+    color: bisque;
+    border-radius: 5px;
+    width: 200px;
+}
+.c{
+    font-size: xx-large;
+    ;
+}
+a{
+    color: beige;
+    text-decoration: none;
+}
+audio{
+    display:none;
+};
